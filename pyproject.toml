@@ -14,7 +14,7 @@ dev = [
     # no longer bundles pip/setuptools wheels for EOL Pythons, so pin an older
     # release that can still seed those environments. Used only in this repo's
     # test suite.
-    "virtualenv<20.27",
+    "virtualenv<21.16",
 ]
 
 # ruff
